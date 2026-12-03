@@ -2,7 +2,11 @@ body {
   padding: 50px;
   font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
   text-align: center;
-  background-color: lightblue;
+  background-image: url('../images/notepad.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-color: burlywood;
 }
 
 a {
@@ -12,4 +16,25 @@ a {
 img {
   max-width: 60vw;
   max-height: 50vh;
+}
+
+h1 {
+  font-size: 90px;
+  font-family: "Mogra", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+  color: lightblue;
+  text-shadow:
+    -2px -2px 0 blue,
+    2px -2px 0 blue,
+    -2px 2px 0 blue,
+    2px 2px 0 blue;
+}
+
+h2 {
+  font-family: "Indie Flower", cursive;
+  font-weight: 600;
+  font-style: normal;
 }
